@@ -1,19 +1,19 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ffffff&height=190&section=header&text=mave&fontSize=72&fontColor=000000&fontAlignY=40&desc=developer%20%C2%B7%20web%20%C2%B7%20open%20source&descSize=18&descAlignY=62&descColor=000000&animation=fadeIn" alt="mave" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:7A9CFF&height=190&section=header&text=mave&fontSize=72&fontColor=ffffff&fontAlignY=42&desc=developer%20%C2%B7%20web%20%C2%B7%20open%20source&descSize=18&descAlignY=68&animation=twinkling" alt="mave" />
 </p>
 
 <br>
 
 <p align="center">
   <a href="https://github.com/mave">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=000000&center=true&vCenter=true&width=520&height=40&lines=Hi%2C+I'm+mave;Full-stack+developer;JS+%C2%B7+TS+%C2%B7+Python+%C2%B7+Next.js" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=7A9CFF&center=true&vCenter=true&width=520&height=40&lines=Hi%2C+I'm+mave;Full-stack+developer;JS+%C2%B7+TS+%C2%B7+Python+%C2%B7+Next.js" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://discord.com/users/1333819555264593992"><img src="https://img.shields.io/badge/@mave-000000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord profili" /></a>
-  <a href="https://github.com/mave"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=mave&label=Profile%20views&color=000000&style=for-the-badge" alt="Profile views" />
+  <a href="https://discord.com/users/1333819555264593992"><img src="https://img.shields.io/badge/@mave-000000?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord profili" /></a>
+  <a href="https://discord.gg/mitzuu"><img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mave&label=Profile%20views&color=000000&style=for-the-badge&base=90" alt="Profile views" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffffff,50:000000,100:ffffff&height=2&section=header" alt="" />
@@ -79,7 +79,7 @@ class Mave {
 <h3 align="center">GitHub Stats</h3>
 
 <p align="center">
-  <img width="62%" src="https://streak-stats.demolab.com?user=mave&theme=default&hide_border=true&background=00000000&ring=000000&fire=000000&currStreakNum=000000&sideNums=000000&currStreakLabel=000000&sideLabels=000000&dates=000000" alt="GitHub seri" />
+  <img width="62%" src="https://streak-stats.demolab.com?user=mave&theme=default&hide_border=true&background=00000000&ring=7A9CFF&fire=7A9CFF&currStreakNum=000000&currStreakLabel=7A9CFF&sideNums=000000&sideLabels=444444&dates=666666" alt="GitHub seri" />
 </p>
 
 <p align="center">
