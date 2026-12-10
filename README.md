@@ -1,10 +1,12 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f5f5f5,50:d9d9d9,100:f5f5f5&height=190&section=header&text=mave&fontSize=72&fontColor=111111&fontAlignY=40&desc=developer%20%C2%B7%20web%20%C2%B7%20open%20source&descSize=18&descAlignY=62&descColor=444444&animation=fadeIn" alt="mave" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ffffff&height=190&section=header&text=mave&fontSize=72&fontColor=000000&fontAlignY=40&desc=developer%20%C2%B7%20web%20%C2%B7%20open%20source&descSize=18&descAlignY=62&descColor=000000&animation=fadeIn" alt="mave" />
 </p>
+
+<br>
 
 <p align="center">
   <a href="https://github.com/mave">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=6B7280&center=true&vCenter=true&width=520&height=40&lines=Hi%2C+I'm+mave;Full-stack+developer;JS+%C2%B7+TS+%C2%B7+Python+%C2%B7+Next.js" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=000000&center=true&vCenter=true&width=520&height=40&lines=Hi%2C+I'm+mave;Full-stack+developer;JS+%C2%B7+TS+%C2%B7+Python+%C2%B7+Next.js" alt="Typing SVG" />
   </a>
 </p>
 
@@ -14,7 +16,9 @@
   <img src="https://komarev.com/ghpvc/?username=mave&label=Profile%20views&color=000000&style=for-the-badge" alt="Profile views" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffffff,50:c9ced6,100:ffffff&height=2&section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffffff,50:000000,100:ffffff&height=2&section=header" alt="" />
+
+<br>
 
 <table align="center">
 <tr>
@@ -53,12 +57,14 @@ class Mave {
 <h3>Discord</h3>
 
 <a href="https://discord.com/users/1333819555264593992">
-  <img width="100%" src="https://lanyard.cnrad.dev/api/1333819555264593992?theme=light&bg=ffffff&borderRadius=10px" alt="Discord durumu" />
+  <img width="100%" src="https://lanyard.cnrad.dev/api/1333819555264593992?theme=dark&bg=000000&borderRadius=10px" alt="Discord durumu" />
 </a>
 
 </td>
 </tr>
 </table>
+
+<br>
 
 <h3 align="center">Languages & Tools</h3>
 
@@ -66,12 +72,14 @@ class Mave {
   <img src="https://skillicons.dev/icons?i=js,ts,py,react,nextjs,nodejs,mongodb,git,github,vscode&theme=light" alt="Tools" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffffff,50:c9ced6,100:ffffff&height=2&section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffffff,50:000000,100:ffffff&height=2&section=header" alt="" />
+
+<br>
 
 <h3 align="center">GitHub Stats</h3>
 
 <p align="center">
-  <img width="62%" src="https://streak-stats.demolab.com?user=mave&theme=default&hide_border=true&background=00000000&ring=6B7280&fire=6B7280&currStreakLabel=6B7280&sideLabels=6B7280&dates=9CA3AF" alt="GitHub seri" />
+  <img width="62%" src="https://streak-stats.demolab.com?user=mave&theme=default&hide_border=true&background=00000000&ring=000000&fire=000000&currStreakNum=000000&sideNums=000000&currStreakLabel=000000&sideLabels=000000&dates=000000" alt="GitHub seri" />
 </p>
 
 <p align="center">
