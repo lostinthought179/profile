@@ -1,4 +1,8 @@
 <p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7A9CFF,50:302b63,100:0f0c29&height=120&section=header" alt="" />
+</p>
+
+<p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:7A9CFF&height=190&section=header&text=mave&fontSize=72&fontColor=ffffff&fontAlignY=42&desc=developer%20%C2%B7%20web%20%C2%B7%20open%20source&descSize=18&descAlignY=68&animation=twinkling" alt="mave" />
 </p>
 
@@ -86,4 +90,8 @@ class Mave {
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mave&theme=default" alt="Stats" />
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mave&theme=default" alt="Top languages" />
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mave&theme=default" alt="Repos per language" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7A9CFF,50:302b63,100:0f0c29&height=120&section=footer" alt="" />
 </p>
